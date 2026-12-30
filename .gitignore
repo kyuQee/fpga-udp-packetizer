@@ -1,0 +1,24 @@
+# Vivado logs, journals, and temp files
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+.Xil/
+vivado_pid*.zip
+vivado_pid*.str
+
+# IP Packager scratch projects
+tmp_edit_project.*
+edit_*.xpr
+edit_*.cache/
+edit_*.hw/
+edit_*.ip_user_files/
+edit_*.sim/
+edit_*.runs/
+*.tmp/
+
+# Editor / OS noise
+*.swp
+*~
+.DS_Store
